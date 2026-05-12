@@ -1,0 +1,16 @@
+# India Vibe Economy Index — environment config
+# Fill in the values below. Only 2 keys needed.
+
+# --- Groq (FREE — sign up at console.groq.com, no credit card) ---
+GROQ_API_KEY=paste_your_groq_key_here
+
+# --- data.gov.in (FREE — register at data.gov.in) ---
+DATAGOV_API_KEY=paste_your_datagov_key_here
+
+# --- App config (leave these as-is) ---
+DATABASE_URL=sqlite+aiosqlite:///./vibe_index.db
+LOG_LEVEL=INFO
+
+# --- Groq model selection (leave these as-is) ---
+GROQ_FUSION_MODEL=llama-3.1-8b-instant
+GROQ_NARRATOR_MODEL=llama-3.3-70b-versatile
